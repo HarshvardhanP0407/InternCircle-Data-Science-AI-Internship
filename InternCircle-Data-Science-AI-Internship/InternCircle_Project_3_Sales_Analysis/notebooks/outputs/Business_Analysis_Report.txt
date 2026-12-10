@@ -1,0 +1,50 @@
+
+==================================================
+CUSTOMER AND E-COMMERCE SALES ANALYSIS
+InternCircle - Data Science & AI Internship
+==================================================
+
+DATASET INFORMATION
+-------------------
+Total Records: 1500
+Total Columns: 11
+Unique Customers: 391
+Total Orders: 1500
+
+SALES SUMMARY
+-------------
+Total Revenue: 105899295.40
+Average Order Value: 70599.53
+
+KEY FINDINGS
+------------
+1. Highest revenue category: Electronics
+2. Highest revenue product: Keyboard
+3. Highest revenue region: South
+4. Highest revenue month: 2025-08
+5. Highest spending customer: CUST0076
+6. Top customer spending: 918737.25
+
+RECOMMENDATIONS
+---------------
+1. Focus marketing campaigns on high-revenue categories.
+2. Promote popular products through special offers.
+3. Analyze regional performance to improve sales.
+4. Reward valuable customers through loyalty programs.
+5. Monitor monthly revenue to identify sales trends.
+
+NEXT STEPS
+----------
+1. Collect real-world e-commerce sales data.
+2. Build a customer segmentation model.
+3. Develop a sales forecasting model.
+4. Create an interactive sales dashboard.
+
+NOTE
+----
+This project uses a synthetically generated dataset
+for educational and analytical purposes.
+
+==================================================
+END OF REPORT
+==================================================

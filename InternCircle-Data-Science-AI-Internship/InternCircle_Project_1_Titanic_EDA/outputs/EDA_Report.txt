@@ -1,0 +1,29 @@
+TITANIC DATASET - EXPLORATORY DATA ANALYSIS
+=======================================================
+
+Total Passengers: 891
+Total Features: 16
+Survived: 342
+Did Not Survive: 549
+Overall Survival Rate: 38.38%
+
+SURVIVAL RATE BY GENDER
+sex
+female    74.20
+male      18.89
+Name: survived, dtype: float64
+
+SURVIVAL RATE BY PASSENGER CLASS
+pclass
+1    62.96
+2    47.28
+3    24.24
+Name: survived, dtype: float64
+
+AVERAGE PASSENGER AGE
+29.36
+
+KEY FINDINGS
+- Female passengers had a higher survival rate than male passengers.
+- First-class passengers had a higher survival rate than third-class passengers.
+- Passenger age and family size can also be explored as survival-related factors.

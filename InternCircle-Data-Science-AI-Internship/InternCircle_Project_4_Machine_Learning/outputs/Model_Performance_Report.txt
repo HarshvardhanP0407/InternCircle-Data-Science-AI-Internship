@@ -1,0 +1,72 @@
+
+==================================================
+FIRST MACHINE LEARNING CLASSIFIER
+InternCircle - Data Science & AI Internship
+==================================================
+
+ALGORITHM
+---------
+Decision Tree Classifier
+
+DATASET
+-------
+Breast Cancer Wisconsin Dataset
+
+Total Records: 569
+Total Features: 30
+Training Records: 455
+Testing Records: 114
+
+MODEL PERFORMANCE
+-----------------
+Accuracy: 92.11%
+Precision: 0.9565
+Recall: 0.9167
+F1 Score: 0.9362
+
+CLASSIFICATION REPORT
+---------------------
+              precision    recall  f1-score   support
+
+   malignant       0.87      0.93      0.90        42
+      benign       0.96      0.92      0.94        72
+
+    accuracy                           0.92       114
+   macro avg       0.91      0.92      0.92       114
+weighted avg       0.92      0.92      0.92       114
+
+
+FEATURE IMPORTANCE
+------------------
+             Feature  Importance
+        worst radius    0.714332
+worst concave points    0.118831
+       texture error    0.053907
+       worst texture    0.031473
+     worst concavity    0.016712
+    worst smoothness    0.012978
+          area error    0.012371
+        mean texture    0.011536
+      worst symmetry    0.010987
+          worst area    0.008652
+
+CONCLUSION
+----------
+A Decision Tree Classification model was trained
+and evaluated using the Breast Cancer Wisconsin
+dataset.
+
+The model predicts whether a sample is classified
+as malignant or benign.
+
+The model was evaluated using accuracy, precision,
+recall, F1 score, and confusion matrix.
+
+NOTE
+----
+This is an educational machine learning project.
+Its predictions are not intended for medical diagnosis.
+
+==================================================
+END OF REPORT
+==================================================
